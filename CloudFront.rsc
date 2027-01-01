@@ -117,4 +117,4 @@ add address=120.253.241.160/27 list=CloudFrontips
 add address=3.173.128.0/18 list=CloudFrontips
 add address=64.252.64.0/18 list=CloudFrontips
  
-## Updated Tue Dec  1 15:09:32 UTC 2026 - LAYERWEB.COM.TR Project
+## Updated Fri Jan  1 05:59:07 UTC 2027 - LAYERWEB.COM.TR Project
